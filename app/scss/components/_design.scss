@@ -1,0 +1,38 @@
+.design {
+  padding: 96px 0 120px;
+  background-color: #fff;
+
+  @include r(1199) {
+    padding: 80px 0;
+  }
+
+  @include r(480) {
+    padding: 40px 0;
+  }
+
+  &__title {
+    margin-bottom: 22px;
+
+    @include r(1199) {
+      margin-bottom: 10px;
+    }
+  }
+
+  &__filter {
+    margin-bottom: 78px;
+
+    @include r(1199) {
+      margin-bottom: 50px;
+    }
+
+    @include r(480) {
+      margin-bottom: 30px;
+    }
+  }
+
+  &__inner{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

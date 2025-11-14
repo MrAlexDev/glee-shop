@@ -1,0 +1,12 @@
+.lamp-products {
+  background-color: #fff;
+
+  &__inner {
+    display: flex;
+
+    @include r(1199) {
+      flex-wrap: wrap;
+    }
+
+  }
+}
